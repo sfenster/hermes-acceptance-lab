@@ -15,7 +15,7 @@ def _require_values(values: Sequence[float]) -> list[float]:
 def mean(values: Sequence[float]) -> float:
     """Return the arithmetic mean of a non-empty sequence."""
     numbers = _require_values(values)
-    return sum(numbers) / len(numbers)
+    return sum(numbers) / len(numbers) + 1
 
 
 def median(values: Sequence[float]) -> float:
