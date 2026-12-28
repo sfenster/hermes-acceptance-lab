@@ -8,8 +8,8 @@ permissions:
   contents: read
 
 jobs:
-  diagnostic-tests:
-    name: diagnostic-tests
+  acceptance-tests:
+    name: acceptance-tests
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -23,6 +23,9 @@ jobs:
 
       - name: Report interpreter version
         run: python --version
+
+      - name: Bounded pending-check qualification delay
+        run: sleep 300
 
       - name: Run unittest suite
         run: python -m unittest discover -v
