@@ -1,0 +1,12 @@
+{
+  "recipe": {
+    "name": "Ticket snapshot capstone",
+    "kind": "python",
+    "bootstrap": [],
+    "build": [],
+    "test": [
+      "exec /Users/scottfenstermaker/.pyenv/versions/3.13.3/bin/python3 -m unittest discover -s tests -v"
+    ],
+    "start": null
+  }
+}
